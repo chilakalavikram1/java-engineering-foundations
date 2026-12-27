@@ -1,1 +1,1 @@
-# java-engineering-foundations
+Java engineering foundations, custom data structures, algorithms and backend development.
